@@ -3,7 +3,7 @@
 <h1>Hi, I'm Yash Pardeshi 👋</h1>
 <h3>SWE & AI/ML Developer  •  Computer Vision (PyTorch, OpenCV)  •  Space & Defence Technology</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Pardeshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-pardeshi-84898b37a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Pardeshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashpardeshi-dev/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://portfolio.yashpardeshi.workers.dev/)
 [![Everyday Digital Toolkit](https://img.shields.io/badge/Live_App-17_Offline_Tools-EA580C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://varun3264-pardeshi.github.io/offline-digital-tools/)
 [![3D UAV Flight Simulator](https://img.shields.io/badge/3D_Simulator-CD--UAV_3.5-0284C7?style=for-the-badge&logo=Codesandbox&logoColor=white)](https://varun3264-pardeshi.github.io/Cropped-Delta-UAV-Analysis/index.html)
@@ -11,8 +11,8 @@
 
 <br/>
 
-[![BSERC Intern](https://img.shields.io/badge/3×_Intern-BSERC_Def--Space_&_GenAI-7C3AED?style=flat-square)](https://www.linkedin.com/in/yash-pardeshi-84898b37a/)
-[![SIH 2026](https://img.shields.io/badge/SIH_2026-Top_100_Internal_Qualifier-D97706?style=flat-square)](https://www.linkedin.com/in/yash-pardeshi-84898b37a/)
+[![BSERC Intern](https://img.shields.io/badge/3×_Intern-BSERC_Def--Space_&_GenAI-7C3AED?style=flat-square)](https://www.linkedin.com/in/yashpardeshi-dev/)
+[![SIH 2026](https://img.shields.io/badge/SIH_2026-Top_100_Internal_Qualifier-D97706?style=flat-square)](https://www.linkedin.com/in/yashpardeshi-dev/)
 [![ISRO BAH 2026](https://img.shields.io/badge/ISRO_BAH_2026-2026H2S06BAH--P36696-10B981?style=flat-square)](https://github.com/varun3264-pardeshi/project-iSRO-)
 [![Certifications](https://img.shields.io/badge/Verified_Certifications-17+-2563EB?style=flat-square)](#-verified-licenses--certifications-17)
 
@@ -174,7 +174,7 @@
 
 ### 🤝 Let's Connect & Build Impactful Systems
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-Yash_Pardeshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-pardeshi-84898b37a/)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-Yash_Pardeshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashpardeshi-dev/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://portfolio.yashpardeshi.workers.dev/)
 
 </div>
