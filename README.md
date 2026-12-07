@@ -4,6 +4,7 @@
 <h3>SWE & AI/ML Developer  •  Computer Vision (PyTorch, OpenCV)  •  Space & Defence Technology</h3>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Pardeshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-pardeshi-84898b37a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://portfolio.yashpardeshi.workers.dev/)
 [![Everyday Digital Toolkit](https://img.shields.io/badge/Live_App-17_Offline_Tools-EA580C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://varun3264-pardeshi.github.io/offline-digital-tools/)
 [![3D UAV Flight Simulator](https://img.shields.io/badge/3D_Simulator-CD--UAV_3.5-0284C7?style=for-the-badge&logo=Codesandbox&logoColor=white)](https://varun3264-pardeshi.github.io/Cropped-Delta-UAV-Analysis/index.html)
 [![Antariksh Sankalp](https://img.shields.io/badge/ISRO_Hackathon-Antariksh_Sankalp-059669?style=for-the-badge&logo=satellite&logoColor=white)](https://varun3264-pardeshi.github.io/project-iSRO-/web_frontend/index.html)
@@ -174,6 +175,6 @@
 ### 🤝 Let's Connect & Build Impactful Systems
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-Yash_Pardeshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-pardeshi-84898b37a/)
-[![Portfolio Hub](https://img.shields.io/badge/Explore_Live_Toolkit-17_Offline_Tools-EA580C?style=for-the-badge&logo=rocket&logoColor=white)](https://varun3264-pardeshi.github.io/offline-digital-tools/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://portfolio.yashpardeshi.workers.dev/)
 
 </div>
