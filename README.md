@@ -5,6 +5,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Pardeshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashpardeshi-dev/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://portfolio.yashpardeshi.workers.dev/)
+[![ATS Resume](https://img.shields.io/badge/ATS_Resume-PDF-1D4ED8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://portfolio.yashpardeshi.workers.dev/assets/Yash_Pardeshi_ATS_Resume_2026.pdf)
 [![Everyday Digital Toolkit](https://img.shields.io/badge/Live_App-17_Offline_Tools-EA580C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://varun3264-pardeshi.github.io/offline-digital-tools/)
 [![3D UAV Flight Simulator](https://img.shields.io/badge/3D_Simulator-CD--UAV_3.5-0284C7?style=for-the-badge&logo=Codesandbox&logoColor=white)](https://varun3264-pardeshi.github.io/Cropped-Delta-UAV-Analysis/index.html)
 [![Antariksh Sankalp](https://img.shields.io/badge/ISRO_Hackathon-Antariksh_Sankalp-059669?style=for-the-badge&logo=satellite&logoColor=white)](https://varun3264-pardeshi.github.io/project-iSRO-/web_frontend/index.html)
@@ -24,7 +25,8 @@
 
 - 🎓 **B.Tech in Computer Science & Engineering ('29)** at **Medicaps University, Indore** (`80.2%`)
 - 🛰️ **3× Space, Defence & Generative AI Intern @ BSERC** (*Bharat Space Education Research Centre*) — Awarded **Letter of Recommendation** for aerospace simulation & AI systems engineering
-- 🏆 **National Hackathons:**
+- 🏆 **National Hackathons & Contests:**
+  - **DSA WAR 2026 (Devengers × Unstop)** — *Rank 38 (Top 100) & Shortlisted* · Certificate of Excellence & Achievement
   - **Smart India Hackathon (SIH 2026)** — *Top 100 Internal Qualifier (out of 300+ teams)* at Medicaps University
   - **ISRO Bharatiya Antariksh Hackathon 2026** — *National Participant* (`ID: 2026H2S06BAH-P36696`) · Thermal/Infrared Satellite Imagery Super-Resolution & Colorization
 - 🛠️ **Builder Mindset:** Shipped **20+ end-to-end applications** across client-side offline web tools, 60 FPS 3D flight simulators, and computer vision pipelines.
@@ -176,5 +178,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-Yash_Pardeshi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashpardeshi-dev/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://portfolio.yashpardeshi.workers.dev/)
+[![ATS Resume](https://img.shields.io/badge/ATS_Resume-PDF-1D4ED8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://portfolio.yashpardeshi.workers.dev/assets/Yash_Pardeshi_ATS_Resume_2026.pdf)
 
 </div>
