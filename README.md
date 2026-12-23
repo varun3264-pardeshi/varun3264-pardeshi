@@ -13,9 +13,10 @@
 <br/>
 
 [![BSERC Intern](https://img.shields.io/badge/3×_Intern-BSERC_Def--Space_&_GenAI-7C3AED?style=flat-square)](https://www.linkedin.com/in/yashpardeshi-dev/)
+[![DSA WAR 2026](https://img.shields.io/badge/DSA_WAR_2026-Rank_38_Top_100-EC4899?style=flat-square)](https://www.linkedin.com/in/yashpardeshi-dev/)
 [![SIH 2026](https://img.shields.io/badge/SIH_2026-Top_100_Internal_Qualifier-D97706?style=flat-square)](https://www.linkedin.com/in/yashpardeshi-dev/)
 [![ISRO BAH 2026](https://img.shields.io/badge/ISRO_BAH_2026-2026H2S06BAH--P36696-10B981?style=flat-square)](https://github.com/varun3264-pardeshi/project-iSRO-)
-[![Certifications](https://img.shields.io/badge/Verified_Certifications-17+-2563EB?style=flat-square)](#-verified-licenses--certifications-17)
+[![Certifications](https://img.shields.io/badge/Verified_Certifications-19+-2563EB?style=flat-square)](#-verified-licenses--certifications-19)
 
 </div>
 
@@ -23,7 +24,7 @@
 
 ## ⚡ Executive Snapshot
 
-- 🎓 **B.Tech in Computer Science & Engineering ('29)** at **Medicaps University, Indore** (`80.2%`)
+- 🎓 **B.Tech in Computer Science & Engineering ('29)** at **Medicaps University, Indore, MP, India** (`80.2%`)
 - 🛰️ **3× Space, Defence & Generative AI Intern @ BSERC** (*Bharat Space Education Research Centre*) — Awarded **Letter of Recommendation** for aerospace simulation & AI systems engineering
 - 🏆 **National Hackathons & Contests:**
   - **DSA WAR 2026 (Devengers × Unstop)** — *Rank 38 (Top 100) & Shortlisted* · Certificate of Excellence & Achievement
@@ -148,23 +149,25 @@
 
 ---
 
-## 🏅 Verified Licenses & Certifications (17)
+## 🏅 Verified Licenses & Certifications (19)
 
 | Certification / Program | Issuing Organization | Issued | Credential / Verification ID |
 | :--- | :--- | :---: | :--- |
 | **AI and Machine Learning Algorithms and Techniques** | **Microsoft (Coursera)** | Nov 2026 | [`2W3TTFPT91ED`](https://coursera.org/verify/2W3TTFPT91ED) |
+| **Google AI Essentials — Discover the Art of Prompting** | **Google (Coursera)** | Nov 2026 | [`B18UZZKRCKRK`](https://coursera.org/verify/B18UZZKRCKRK) |
+| **Google AI Essentials — Maximize Productivity With AI Tools** | **Google (Coursera)** | Nov 2026 | [`FG7CEABH15LJ`](https://coursera.org/verify/FG7CEABH15LJ) |
+| **Google AI Essentials — Introduction to AI** | **Google (Coursera)** | Nov 2026 | [`JB96STWH05T4`](https://coursera.org/verify/JB96STWH05T4) |
 | **TCS iON Career Edge — AI Foundation** | **TCS iON (Tata Consultancy Services)** | Nov 2026 | `279243-33140621-1016` |
-| **Bharatiya Antariksh Hackathon 2026** | **ISRO (Indian Space Research Org.)** | Sep 2026 | `2026H2S06BAH-P36696` |
-| **Foundations of AI and Machine Learning** | **Microsoft (Coursera)** | Aug 2026 | `SIO2LJL9BIX1` |
+| **Bharatiya Antariksh Hackathon 2026** | **ISRO (Indian Space Research Org.)** | Sep 2026 | [`2026H2S06BAH-P36696`](https://certificate.hack2skill.com/verify/2026H2S06BAH-P36696) |
+| **Foundations of AI and Machine Learning** | **Microsoft (Coursera)** | Aug 2026 | [`SIO2LJL9BIX1`](https://www.coursera.org/account/accomplishments/records/SIO2LJL9BIX1) |
 | **Introduction to Generative AI and Agents** | **Microsoft** | Jul 2026 | Verified Badge |
-| **Certificate of Completion: Claude 101** | **Anthropic** | Jul 2026 | `48r7pv7db29v` |
-| **Introduction to Data Science** | **Cisco** | Jul 2026 | Credly Verified |
+| **Certificate of Completion: Claude 101** | **Anthropic** | Jul 2026 | [`48r7pv7db29v`](https://verify.skilljar.com/c/48r7pv7db29v) |
+| **Introduction to Data Science** | **Cisco Networking Academy** | Jul 2026 | [Credly Verified](https://www.credly.com/badges/0e8711b2-ebc4-4b87-9bfb-e63fc05a528e/linked_in_profile) |
 | **Introduction to Deep Learning** | **Infosys Springboard** | Oct 2026 | Verified Certificate |
 | **Advanced Generative AI Internship** | **BSERC** | Nov 2026 | `BSERC-2026-AI-0182` |
 | **Def-Space Autumn Internship Programme 2026** | **BSERC** | Nov 2026 | `BSERC-2026-AI-0216` |
 | **Def-Space Summer Internship Programme 2026** | **BSERC** | Aug 2026 | `BSERC-DSI-2026-1867` |
 | **AI — Data Engineering Analyst** | **NASSCOM** | Jul 2026 | Verified Certificate |
-| **Generative AI Mastermind** | **Outskill** | Sep 2026 | Verified Certificate |
 | **TCS iON Career Edge — Young Professional** | **TCS iON** | Sep 2026 | Verified Certificate |
 | **Data Visualisation: Empowering Business Insights** | **Tata Group (Forage)** | Jul 2026 | `criD8iNogcMo6udXy` |
 | **GenAI Powered Data Analytics Job Simulation** | **Tata Group (Forage)** | Jun 2026 | Verified Certificate |
